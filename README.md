@@ -56,6 +56,7 @@ web-tools 是由[qiilee](https://qiilee.github.io)整理并维护的web相关工
 - [常用CDN](#常用CDN)
 
 ## 图片类
+- [Record to Notes](https://recordtonotes.com) (浏览器端免费本地语音转文字与视频字幕生成工具)
 
   * [Tinypng](https://tinypng.com/) | [智图](http://zhitu.isux.us/) (压缩图片)
   * [Cool Backgrounds](https://coolbackgrounds.io/) (生成好看的渐变背景图)
